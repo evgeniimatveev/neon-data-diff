@@ -42,10 +42,11 @@ The tool leaves its own track record here, rebuilt daily from real runs (not typ
 | [#12](https://github.com/evgeniimatveev/uber-driver-analytics/pull/12) Demo: UTC date + neon-data-diff PR check | ⚠️ 1 of 2 table(s) changed | `mart_monthly_trips` 27 → 26 (+0 −1 ~13) | 51.9% | closed · 2026-11-23 |
 
 #### Daily flow (drift watch)
-Last 8 daily run(s) with the drift check: **8 without a flagged rewrite**, 0 flagged or failed. Drift issues opened so far: **0**.
+Last 9 daily run(s) with the drift check: **9 without a flagged rewrite**, 0 flagged or failed. Drift issues opened so far: **0**.
 
 | Date | Run | Drift check |
 |---|---|---|
+| 2026-12-03 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/47147442689) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-02 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/46877463517) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-01 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/46575015019) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-11-29 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/46312528624) | ✅ passed (growth only, or skipped on a first run) |
