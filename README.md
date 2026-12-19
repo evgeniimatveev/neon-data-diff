@@ -46,6 +46,7 @@ Last 14 daily run(s) with the drift check: **14 without a flagged rewrite**, 0 f
 
 | Date | Run | Drift check |
 |---|---|---|
+| 2026-12-18 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/50361416893) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-17 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/50129916233) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-16 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/49915188314) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-16 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/49738517375) | ✅ passed (growth only, or skipped on a first run) |
@@ -59,7 +60,6 @@ Last 14 daily run(s) with the drift check: **14 without a flagged rewrite**, 0 f
 | 2026-12-08 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/47977455518) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-06 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/47704713250) | ✅ passed (growth only, or skipped on a first run) |
 | 2026-12-05 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/47572401328) | ✅ passed (growth only, or skipped on a first run) |
-| 2026-12-04 | [schedule](https://github.com/evgeniimatveev/job-market-pulse/actions/runs/47431589979) | ✅ passed (growth only, or skipped on a first run) |
 
 <sub>Built by <code>scripts/build_findings.py</code> from public GitHub data (the bot's sticky comments and the daily workflow's runs). Nothing here is typed by hand.</sub>
 
